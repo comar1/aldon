@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&family=Noto+Serif:ital,wdth,wght@0,62.5..100,500;1,62.5..100,500&family=WindSong:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        font-family: "Noto Serif", serif;
+    }
+}
+/* * {
+    outline: 1px solid red;
+    background: black;
+    color: white
+} */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+#app {
+    min-height: 98vh;
+}
+
+.noto-serif-semi {
+    font-family: "Noto Serif", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 87.5;
+}
